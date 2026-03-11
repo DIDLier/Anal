@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, serif;
+  background-color: #f4f1eb;
+  color: #1a1510;
+}
+
+
+.dashboard-header {
+  background-color: #1a1510;
+  color: #f4f1eb;
+  padding: 32px;
+  text-align: center;
+  border-bottom: 4px solid #c0392b;
+}
+
+.dashboard-header h1 {
+  font-size: 28px;
+  font-weight: normal;
+  margin-bottom: 8px;
+}
+
+.dashboard-header p {
+  font-size: 13px;
+  color: #9a8e7e;
+  letter-spacing: 0.1em;
+}
+
+
+.dashboard-main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+.event-list h2 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #7a6e5e;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #c8bfaa;
+  padding-bottom: 10px;
+}
+
+.event-card {
+  background-color: #fffdf8;
+  border: 1px solid #d5cfc4;
+  border-left: 4px solid #c0392b;
+  border-radius: 6px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.event-card h2 {
+  font-size: 20px;
+  font-weight: normal;
+  margin-bottom: 14px;
+  color: #1a1510;
+}
+
+.event-card p {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #3a3028;
+}
+
+.event-card button {
+  margin-top: 14px;
+  padding: 8px 16px;
+  font-size: 13px;
+  background-color: transparent;
+  border: 1px solid #c0392b;
+  color: #c0392b;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.event-card button:hover {
+  background-color: #c0392b;
+  color: #fff;
+}
+
+
+.student-list {
+  list-style: none;
+  margin-top: 14px;
+  border-top: 1px solid #e0d8cc;
+  padding-top: 10px;
+}
+
+.student-list li {
+  font-size: 13px;
+  padding: 5px 0;
+  border-bottom: 1px solid #f0ebe0;
+  color: #3a3028;
+}
